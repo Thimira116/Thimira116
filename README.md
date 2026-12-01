@@ -1,3 +1,4 @@
+
 <!-- Profile Header -->
 <h1 align="center">👋 Hi, I'm <span style="color:#00BFFF;">Thimira Savinda</span></h1>
 <h3 align="center">💻 IT Student | Web Developer | Tech Enthusiast</h3>
@@ -10,7 +11,8 @@
 
 ### 🧠 About Me
 - 🎓 I'm currently pursuing a **Higher National Diploma in Information Technology**
-- 🌱 Learning **React**, **Flutter**, **Wordpress** and **UI/UX Design**
+- 🌱 Learning **React**, **Flutter**, **Python** and **UI/UX Design**
+- 💻 Experienced in **WordPress Development** using **Elementor, Flatsome and UX Builder**
 - 💡 Passionate about **Full-Stack Development**, **Modern Web Apps** and **Quality Assurance**
 - ⚡ Fun fact: I love exploring **tech innovations** and **creative design ideas**
 
@@ -18,16 +20,14 @@
 
 ### 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,react,mysql,git,github,vscode,figma,python,java,c#,wordpress"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,react,mysql,git,github,vscode,figma,python,java" />
 </p>
 
 ---
 
 ### 📈 GitHub Insights
 <p align="center">
- 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thimira116&theme=tokyonight&hide_border=true" height="160"/>
- 
 </p>
 
 ---
