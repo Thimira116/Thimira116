@@ -18,10 +18,13 @@
 
 ---
 
+
+<!-- Tech Stack -->
 ### 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,wordpress,react,mysql,git,github,vscode,figma,python,java" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,react,mysql,wordpress,cs,python,java,flutter,git,github,vscode,figma" />
 </p>
+
 
 ---
 
