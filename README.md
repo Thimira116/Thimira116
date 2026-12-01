@@ -22,7 +22,7 @@
 <!-- Tech Stack -->
 ### 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,react,mysql,wordpress,cs,python,java,flutter,git,github,vscode,figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,react,mysql,wordpress,cs,python,java,git,github,vscode,figma" />
 </p>
 
 
